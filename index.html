@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hairsalonKU | 本来の自分へ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-bg: #ffffff;
+            --text-color: #333333;
+            --accent-color: #a89379; /* シャンパンゴールド */
+            --light-gray: #f4f4f4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Serif JP', serif;
+            background-color: var(--main-bg);
+            color: var(--text-color);
+            line-height: 1.8;
+            word-wrap: break-word;
+        }
+
+        /* ヒーローセクション（ご提示の画像を背景に設定） */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            /* 提供された画像を背景に設定 */
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+                        url('https://r.jina.ai/i/6f0920f0196245d6888f4e2f9d658c4f'); 
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            padding: 20px;
+        }
+
+        .hero p.catchphrase {
+            font-size: 0.9rem;
+            letter-spacing: 0.3rem;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            letter-spacing: 0.4rem;
+            margin-bottom: 20px;
+            font-weight: 500;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+        }
+
+        .hero .concept-box {
+            font-size: 1.1rem;
+            border: 1px solid #fff;
+            padding: 8px 30px;
+            display: inline-block;
+            letter-spacing: 0.2rem;
+        }
+
+        /* セクション共通 */
+        .section {
+            padding: 80px 20px;
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            letter-spacing: 0.2rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 1px;
+            background-color: var(--accent-color);
+        }
+
+        /* コンセプト */
+        .concept-text {
+            font-size: 1rem;
+            text-align: left;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            line-height: 2.2;
+        }
+
+        /* メニュー */
+        .menu-list {
+            text-align: left;
+            margin-bottom: 60px;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .menu-name {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .menu-price {
+            font-size: 1.1rem;
+            color: var(--accent-color);
+        }
+
+        /* Calendly 埋め込みエリア */
+        .calendly-container {
+            width: 100%;
+            min-width: 320px;
+            height: 700px; /* カレンダーの高さ */
+        }
+
+        /* フッター */
+        footer {
+            background-color: #f9f9f9;
+            padding: 60px 20px 120px; /* フローティングボタンの余白 */
+            text-align: center;
+            font-size: 0.8rem;
+            letter-spacing: 0.1rem;
+        }
+
+        /* 固定予約ボタン（スマホ用） */
+        .floating-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            background-color: var(--text-color);
+            color: #fff;
+            text-align: center;
+            padding: 16px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 0.15rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            z-index: 1000;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <p class="catchphrase">個室で一対一のプライベート空間</p>
+        <h1>hairsalonKU</h1>
+        <div class="concept-box">本来の自分へ</div>
+    </header>
+
+    <section class="section">
+        <h2 class="section-title">Concept</h2>
+        <p class="concept-text">
+            喧騒を忘れ、自分らしさを取り戻す場所。<br>
+            完全個室のプライベートな空間で、最初から最後まで一人のスタイリストが担当いたします。<br>
+            鏡の中に映る「本来の自分」に出会う、特別なひとときをお過ごしください。
+        </p>
+    </section>
+
+    <section class="section" style="background-color: #fafafa;">
+        <h2 class="section-title">Menu</h2>
+        <div class="menu-list">
+            <div class="menu-item">
+                <span class="menu-name">カット</span>
+                <span class="menu-price">¥0</span>
+            </div>
+            <div class="menu-item">
+                <span class="menu-name">カットパーマ</span>
+                <span class="menu-price">¥0</span>
+            </div>
+            <div class="menu-item">
+                <span class="menu-name">カットカラー</span>
+                <span class="menu-price">¥0</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="reserve">
+        <h2 class="section-title">Reservation</h2>
+        <p style="font-size: 0.85rem; margin-bottom: 20px;">以下よりご希望の日時を選択してください。</p>
+        
+        <div class="calendly-inline-widget calendly-container" data-url="https://calendly.com/hangsongben024/meet-with-me?hide_landing_page_details=1&hide_gdpr_banner=1"></div>
+        <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+    </section>
+
+    <footer>
+        <p>&copy; hairsalonKU</p>
+    </footer>
+
+    <a href="#reserve" class="floating-btn">
+        BOOK NOW / ご予約はこちら
+    </a>
+
+</body>
+</html>
